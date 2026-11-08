@@ -26,5 +26,684 @@
         "feedback": "Bei they steht die Grundform speak."
       }
     ]
+  },
+  {
+    "id": "tenses-past",
+    "title": "Simple Past im Reisebericht",
+    "description": "Ergänze die Verben in einem Bericht über einen abgeschlossenen Ausflug.",
+    "explanation": "Für Ereignisse zu einem abgeschlossenen Zeitpunkt verwendest du das Simple Past. Regelmäßige Verben enden auf -ed, unregelmäßige haben eine eigene Vergangenheitsform.",
+    "memoryTip": "Frag dich: Was passierte damals?",
+    "questions": [
+      {
+        "id": "past-1",
+        "text": "Last Saturday, our class ___ the city museum.",
+        "options": [
+          "visited",
+          "has visited",
+          "visits"
+        ],
+        "correctIndex": 0,
+        "feedback": "Last Saturday nennt einen abgeschlossenen Zeitpunkt. Aus visit wird visited."
+      },
+      {
+        "id": "past-2",
+        "text": "The bus ___ at nine yesterday morning.",
+        "options": [
+          "has left",
+          "leaved",
+          "left"
+        ],
+        "correctIndex": 2,
+        "feedback": "Die Vergangenheitsform von leave ist left. Der Bus fuhr gestern um neun ab."
+      },
+      {
+        "id": "past-3",
+        "text": "At the ticket desk yesterday, I ___ for a map.",
+        "options": [
+          "have asked",
+          "asked",
+          "asking"
+        ],
+        "correctIndex": 1,
+        "feedback": "Mit yesterday erzählst du, was gestern passiert ist. Ask ist regelmäßig: asked."
+      },
+      {
+        "id": "past-4",
+        "text": "On our walk last Friday, we ___ a small bookshop.",
+        "options": [
+          "have found",
+          "found",
+          "finded"
+        ],
+        "correctIndex": 1,
+        "feedback": "Zu last Friday passt das Simple Past. Die Formen lauten find – found – found."
+      },
+      {
+        "id": "past-5",
+        "text": "The streets ___ empty when we arrived yesterday.",
+        "options": [
+          "were",
+          "was",
+          "have been"
+        ],
+        "correctIndex": 0,
+        "feedback": "Streets ist Plural. Im Simple Past von be steht deshalb were."
+      },
+      {
+        "id": "past-6",
+        "text": "At the end of yesterday’s tour, our guide ___ us a story.",
+        "options": [
+          "telled",
+          "has told",
+          "told"
+        ],
+        "correctIndex": 2,
+        "feedback": "Der Rundgang war gestern. Die Vergangenheitsform von tell lautet told."
+      },
+      {
+        "id": "past-7",
+        "text": "We ___ the ferry home that evening.",
+        "options": [
+          "taken",
+          "have took",
+          "took"
+        ],
+        "correctIndex": 2,
+        "feedback": "That evening verweist hier auf einen vergangenen Abend. Take wird im Simple Past zu took."
+      },
+      {
+        "id": "past-8",
+        "text": "Welche Zeitangabe passt? We crossed the bridge ___.",
+        "options": [
+          "since Tuesday",
+          "two days ago",
+          "so far this week"
+        ],
+        "correctIndex": 1,
+        "feedback": "Two days ago sagt, wann die Überquerung stattfand: vor zwei Tagen."
+      }
+    ]
+  },
+  {
+    "id": "tenses-questions",
+    "title": "Fragen und Verneinungen im Simple Past",
+    "description": "Frag nach einem Ausflug und korrigiere Missverständnisse.",
+    "explanation": "Bei den meisten Verben bildest du Fragen mit did und Verneinungen mit didn’t. Danach folgt die Grundform. Bei be verwendest du was oder were direkt.",
+    "memoryTip": "Did trägt die Vergangenheit: Did you go? Bei be fragst du: Were you there?",
+    "questions": [
+      {
+        "id": "questions-1",
+        "text": "___ you catch the train yesterday?",
+        "options": [
+          "Have",
+          "Did",
+          "Were"
+        ],
+        "correctIndex": 1,
+        "feedback": "Catch steht in der Grundform. Für die Frage nach gestern brauchst du Did."
+      },
+      {
+        "id": "questions-2",
+        "text": "Where did the guide ___ the group last Friday?",
+        "options": [
+          "meet",
+          "met",
+          "meeting"
+        ],
+        "correctIndex": 0,
+        "feedback": "Did trägt schon die Vergangenheit. Deshalb bleibt meet in der Grundform."
+      },
+      {
+        "id": "questions-3",
+        "text": "We didn’t ___ tickets at the station yesterday.",
+        "options": [
+          "bought",
+          "buying",
+          "buy"
+        ],
+        "correctIndex": 2,
+        "feedback": "Nach didn’t steht buy. Bought wäre die Form im bejahten Aussagesatz."
+      },
+      {
+        "id": "questions-4",
+        "text": "___ the shops open when you arrived?",
+        "options": [
+          "Was",
+          "Did",
+          "Were"
+        ],
+        "correctIndex": 2,
+        "feedback": "Die Aussage lautet The shops were open. Für die Frage rückt Were nach vorn."
+      },
+      {
+        "id": "questions-5",
+        "text": "The café ___ open last Sunday.",
+        "options": [
+          "didn’t be",
+          "wasn’t",
+          "weren’t"
+        ],
+        "correctIndex": 1,
+        "feedback": "The café ist Singular. Die verneinte Vergangenheitsform von be lautet hier wasn’t."
+      },
+      {
+        "id": "questions-6",
+        "text": "Did the boat arrive on time? – No, it ___.",
+        "options": [
+          "didn’t",
+          "wasn’t",
+          "hasn’t"
+        ],
+        "correctIndex": 0,
+        "feedback": "Die Kurzantwort greift Did aus der Frage auf: No, it didn’t."
+      },
+      {
+        "id": "questions-7",
+        "text": "Wie fragst du nach der Abfahrtszeit gestern?",
+        "options": [
+          "What time did the bus leave?",
+          "What time did the bus left?",
+          "What time has the bus left yesterday?"
+        ],
+        "correctIndex": 0,
+        "feedback": "What time fragt nach der Uhrzeit. Nach did folgt leave."
+      },
+      {
+        "id": "questions-8",
+        "text": "Welcher Satz bedeutet „Wir haben den Schlüssel gestern nicht gefunden“?",
+        "options": [
+          "We didn’t found the key yesterday.",
+          "We haven’t found the key yesterday.",
+          "We didn’t find the key yesterday."
+        ],
+        "correctIndex": 2,
+        "feedback": "Yesterday verlangt hier das Simple Past. Nach didn’t brauchst du find."
+      }
+    ]
+  },
+  {
+    "id": "tenses-perfect",
+    "title": "Present Perfect bilden",
+    "description": "Setze have oder has und die passende dritte Verbform ein.",
+    "explanation": "Das Present Perfect besteht aus have oder has und dem past participle. Bei he, she und it steht has. In Fragen rückt das Hilfsverb vor das Subjekt.",
+    "memoryTip": "I have seen it. She has seen it. Have they seen it?",
+    "questions": [
+      {
+        "id": "perfect-1",
+        "text": "My cousin ___ never flown in a plane.",
+        "options": [
+          "have",
+          "is",
+          "has"
+        ],
+        "correctIndex": 2,
+        "feedback": "My cousin bezeichnet eine Person. Deshalb lautet die Form has never flown."
+      },
+      {
+        "id": "perfect-2",
+        "text": "We have already ___ our sandwiches.",
+        "options": [
+          "ate",
+          "eaten",
+          "eat"
+        ],
+        "correctIndex": 1,
+        "feedback": "Das past participle von eat ist eaten: eat – ate – eaten."
+      },
+      {
+        "id": "perfect-3",
+        "text": "___ your friends ever tried ice skating?",
+        "options": [
+          "Have",
+          "Has",
+          "Did"
+        ],
+        "correctIndex": 0,
+        "feedback": "Your friends steht im Plural. Die Frage im Present Perfect beginnt mit Have."
+      },
+      {
+        "id": "perfect-4",
+        "text": "The film hasn’t ___ yet.",
+        "options": [
+          "begun",
+          "began",
+          "begin"
+        ],
+        "correctIndex": 0,
+        "feedback": "Nach hasn’t steht die dritte Form: begin – began – begun."
+      },
+      {
+        "id": "perfect-5",
+        "text": "I ___ finished my poster yet.",
+        "options": [
+          "hasn’t",
+          "didn’t",
+          "haven’t"
+        ],
+        "correctIndex": 2,
+        "feedback": "Zu I gehört have. Verneint heißt der Satz I haven’t finished my poster yet."
+      },
+      {
+        "id": "perfect-6",
+        "text": "Has the parcel arrived? – Yes, it ___.",
+        "options": [
+          "have",
+          "has",
+          "did"
+        ],
+        "correctIndex": 1,
+        "feedback": "Die Frage beginnt mit Has. Bei it lautet die kurze Antwort Yes, it has."
+      },
+      {
+        "id": "perfect-7",
+        "text": "Wie fragst du nach einer Erfahrung bis heute?",
+        "options": [
+          "Did you ever slept in a tent?",
+          "Have you ever slept in a tent?",
+          "Have you ever sleep in a tent?"
+        ],
+        "correctIndex": 1,
+        "feedback": "Have you ever …? fragt nach bisherigen Erfahrungen. Das Partizip von sleep lautet slept."
+      },
+      {
+        "id": "perfect-8",
+        "text": "Wie sagst du „Sie hat ihren Schal verloren“ im Present Perfect?",
+        "options": [
+          "She has lost her scarf.",
+          "She has lose her scarf.",
+          "She have lost her scarf."
+        ],
+        "correctIndex": 0,
+        "feedback": "She verlangt has. Die dritte Form von lose ist lost."
+      }
+    ]
+  },
+  {
+    "id": "tenses-duration",
+    "title": "For oder since?",
+    "description": "Entscheide, ob eine Dauer oder ein Anfangspunkt gemeint ist.",
+    "explanation": "For gibt an, wie lange etwas dauert. Since nennt den Zeitpunkt, an dem es angefangen hat. Dauert ein Zustand bis heute an, passt das Present Perfect.",
+    "memoryTip": "For how long? For six months. Since when? Since April.",
+    "questions": [
+      {
+        "id": "duration-1",
+        "text": "The library has been open ___ nine o’clock.",
+        "options": [
+          "since",
+          "for",
+          "ago"
+        ],
+        "correctIndex": 0,
+        "feedback": "Nine o’clock nennt die Uhrzeit, zu der die Bibliothek geöffnet hat. Das ist ein Anfangspunkt."
+      },
+      {
+        "id": "duration-2",
+        "text": "I have known my neighbour ___ six years.",
+        "options": [
+          "since",
+          "ago",
+          "for"
+        ],
+        "correctIndex": 2,
+        "feedback": "Six years beantwortet die Frage „Wie lange?“. Für eine Dauer nimmst du for."
+      },
+      {
+        "id": "duration-3",
+        "text": "We have lived here ___ we were five.",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "correctIndex": 1,
+        "feedback": "We were five beschreibt, wann das Wohnen dort begann. Since kann auch einen ganzen Nebensatz einleiten."
+      },
+      {
+        "id": "duration-4",
+        "text": "It has been quiet ___ half an hour.",
+        "options": [
+          "since",
+          "for",
+          "ago"
+        ],
+        "correctIndex": 1,
+        "feedback": "Half an hour ist eine Zeitspanne. Deshalb heißt es for half an hour."
+      },
+      {
+        "id": "duration-5",
+        "text": "The two musicians have played together ___ 2021.",
+        "options": [
+          "since",
+          "for",
+          "during"
+        ],
+        "correctIndex": 0,
+        "feedback": "Die Jahreszahl nennt den Beginn. Since 2021 heißt „seit 2021“."
+      },
+      {
+        "id": "duration-6",
+        "text": "The climbing wall has been closed ___ the start of term.",
+        "options": [
+          "for",
+          "ago",
+          "since"
+        ],
+        "correctIndex": 2,
+        "feedback": "The start of term ist ein Zeitpunkt. Die Wand ist seit Schuljahresbeginn geschlossen."
+      },
+      {
+        "id": "duration-7",
+        "text": "Wie sagst du „Ich habe dieses Fahrrad seit drei Monaten“?",
+        "options": [
+          "I had this bike since three months.",
+          "I have this bike since three months.",
+          "I have had this bike for three months."
+        ],
+        "correctIndex": 2,
+        "feedback": "Du besitzt es immer noch. Have had beschreibt den fortdauernden Besitz, for three months die Dauer."
+      },
+      {
+        "id": "duration-8",
+        "text": "Welche Frage passt zu „Since last summer“?",
+        "options": [
+          "How often did you meet last summer?",
+          "How long have you known each other?",
+          "When did you last meet?"
+        ],
+        "correctIndex": 1,
+        "feedback": "How long have you known each other? fragt nach der Dauer bis heute. Die Antwort kann den Beginn nennen."
+      }
+    ]
+  },
+  {
+    "id": "tenses-irregular",
+    "title": "Unregelmäßige Verben",
+    "description": "Unterscheide die zweite und die dritte Verbform.",
+    "explanation": "Im bejahten Simple Past brauchst du die zweite Form. Nach have oder has brauchst du die dritte. Bei manchen Verben unterscheiden sie sich deutlich.",
+    "memoryTip": "Schau auf das Hilfsverb: She wrote a note. She has written a note.",
+    "questions": [
+      {
+        "id": "irregular-1",
+        "text": "Yesterday, the photographer ___ a picture of the harbour.",
+        "options": [
+          "taken",
+          "took",
+          "has taken"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yesterday legt die Handlung in die Vergangenheit. Take – took – taken: Hier steht took."
+      },
+      {
+        "id": "irregular-2",
+        "text": "The photographer has ___ three pictures so far.",
+        "options": [
+          "taken",
+          "took",
+          "take"
+        ],
+        "correctIndex": 0,
+        "feedback": "Has braucht das Partizip taken. So far zählt die Bilder bis jetzt."
+      },
+      {
+        "id": "irregular-3",
+        "text": "Last night, we ___ the first chapter.",
+        "options": [
+          "written",
+          "have written",
+          "wrote"
+        ],
+        "correctIndex": 2,
+        "feedback": "Last night ist abgeschlossen. Das Simple Past von write lautet wrote."
+      },
+      {
+        "id": "irregular-4",
+        "text": "The author has ___ a different ending.",
+        "options": [
+          "wrote",
+          "write",
+          "written"
+        ],
+        "correctIndex": 2,
+        "feedback": "Write – wrote – written: Nach has ist written richtig."
+      },
+      {
+        "id": "irregular-5",
+        "text": "At yesterday’s picnic, the dog ___ across the lake.",
+        "options": [
+          "swum",
+          "swam",
+          "has swum"
+        ],
+        "correctIndex": 1,
+        "feedback": "Das Schwimmen gehört zum Picknick von gestern. Die zweite Form von swim lautet swam."
+      },
+      {
+        "id": "irregular-6",
+        "text": "Our dog has never ___ in the sea.",
+        "options": [
+          "swum",
+          "swam",
+          "swim"
+        ],
+        "correctIndex": 0,
+        "feedback": "Swim – swam – swum: Nach has never brauchst du swum."
+      },
+      {
+        "id": "irregular-7",
+        "text": "Last Monday, the team ___ a new captain.",
+        "options": [
+          "chose",
+          "chosen",
+          "has chosen"
+        ],
+        "correctIndex": 0,
+        "feedback": "Für die abgeschlossene Wahl am Montag brauchst du chose, die zweite Form von choose."
+      },
+      {
+        "id": "irregular-8",
+        "text": "The team has already ___ a name for its boat.",
+        "options": [
+          "chose",
+          "choose",
+          "chosen"
+        ],
+        "correctIndex": 2,
+        "feedback": "Die Wahl ist getroffen. Nach has already steht das Partizip chosen."
+      }
+    ]
+  },
+  {
+    "id": "tenses-choice",
+    "title": "Welche Zeitform passt?",
+    "description": "Wähle anhand des Zusammenhangs zwischen Simple Past und Present Perfect.",
+    "explanation": "Ein abgeschlossener Zeitpunkt führt hier zum Simple Past. Bei Erfahrungen bis heute oder einem noch andauernden Zustand passt das Present Perfect.",
+    "memoryTip": "Frag zuerst: Geht es um damals oder um die Zeit bis jetzt?",
+    "questions": [
+      {
+        "id": "choice-1",
+        "text": "We ___ in York from 2018 to 2020. Then we moved away.",
+        "options": [
+          "have lived",
+          "have living",
+          "lived"
+        ],
+        "correctIndex": 2,
+        "feedback": "From 2018 to 2020 setzt Anfang und Ende. Dieser Wohnabschnitt ist vorbei."
+      },
+      {
+        "id": "choice-2",
+        "text": "We still live in York. We ___ here since 2020.",
+        "options": [
+          "lived",
+          "have lived",
+          "are live"
+        ],
+        "correctIndex": 1,
+        "feedback": "Das Wohnen begann 2020 und dauert an. Deshalb steht have lived."
+      },
+      {
+        "id": "choice-3",
+        "text": "How many games ___ your team won so far this season?",
+        "options": [
+          "has",
+          "did",
+          "was"
+        ],
+        "correctIndex": 0,
+        "feedback": "So far reicht bis zum heutigen Stand. Im Satz steht das Partizip won, also passt has."
+      },
+      {
+        "id": "choice-4",
+        "text": "How many games did your team ___ last season?",
+        "options": [
+          "win",
+          "won",
+          "winning"
+        ],
+        "correctIndex": 0,
+        "feedback": "Last season ist abgeschlossen. In der Frage steht nach did die Grundform win."
+      },
+      {
+        "id": "choice-5",
+        "text": "This is the first time I ___ a real dinosaur skeleton.",
+        "options": [
+          "saw yesterday",
+          "am see",
+          "have seen"
+        ],
+        "correctIndex": 2,
+        "feedback": "This is the first time … beschreibt eine erste Erfahrung bis jetzt. Dazu passt have seen."
+      },
+      {
+        "id": "choice-6",
+        "text": "When ___ you visit the exhibition last month?",
+        "options": [
+          "have",
+          "did",
+          "were"
+        ],
+        "correctIndex": 1,
+        "feedback": "Last month nennt einen abgeschlossenen Zeitraum. Die Frage lautet When did you visit …?"
+      },
+      {
+        "id": "choice-7",
+        "text": "Welcher Satz sagt, dass das Warten bis jetzt andauert?",
+        "options": [
+          "We were there for an hour and then left.",
+          "We have been here for an hour and we’re still waiting.",
+          "We arrived an hour late and missed the show."
+        ],
+        "correctIndex": 1,
+        "feedback": "Have been here for an hour verbindet die Ankunft mit jetzt. Still waiting bestätigt, dass das Warten andauert."
+      },
+      {
+        "id": "choice-8",
+        "text": "Welche Ergänzung passt zu einem Rückblick auf einen bestimmten Abend? I met the band ___.",
+        "options": [
+          "after the concert last night",
+          "so far this year",
+          "since the concert"
+        ],
+        "correctIndex": 0,
+        "feedback": "After the concert last night legt das Treffen auf einen abgeschlossenen Abend."
+      }
+    ]
+  },
+  {
+    "id": "tenses-dialogues",
+    "title": "Zeitformen im Dialog",
+    "description": "Lies beide Sätze. Wechselt das Gespräch von einer Erfahrung zu einem einzelnen Ereignis?",
+    "explanation": "In einem Gespräch kann sich der Zeitbezug ändern. Auf eine Frage nach bisherigen Erfahrungen folgt oft eine Nachfrage zu einem bestimmten Besuch.",
+    "memoryTip": "Have you ever been there? – Yes. I went last spring.",
+    "questions": [
+      {
+        "id": "dialogues-1",
+        "text": "“___ to a music festival?” – “Yes, twice so far.”",
+        "options": [
+          "Have you ever been",
+          "Did you ever went",
+          "Have you ever be"
+        ],
+        "correctIndex": 0,
+        "feedback": "Twice so far zählt Erfahrungen bis heute. Have you ever been …? fragt genau danach."
+      },
+      {
+        "id": "dialogues-2",
+        "text": "“When ___ to your first festival?” – “In July last year.”",
+        "options": [
+          "have you gone",
+          "did you went",
+          "did you go"
+        ],
+        "correctIndex": 2,
+        "feedback": "Die Antwort nennt einen abgeschlossenen Zeitpunkt. Die passende Frage verwendet did + go."
+      },
+      {
+        "id": "dialogues-3",
+        "text": "“Can I borrow the blue pen?” – “I’m afraid I ___ it. I still can’t find it.” Wähle das Present Perfect.",
+        "options": [
+          "lost",
+          "have lost",
+          "have lose"
+        ],
+        "correctIndex": 1,
+        "feedback": "Have lost ist das Present Perfect von lose. Der Stift fehlt jetzt noch."
+      },
+      {
+        "id": "dialogues-4",
+        "text": "“Where ___ it last?” – “On the desk yesterday.”",
+        "options": [
+          "have you seen yesterday",
+          "did you see",
+          "did you saw"
+        ],
+        "correctIndex": 1,
+        "feedback": "Gefragt ist nach der letzten konkreten Gelegenheit. Nach did steht see."
+      },
+      {
+        "id": "dialogues-5",
+        "text": "“How long ___ that camera?” – “Since my birthday. I use it all the time.”",
+        "options": [
+          "have you had",
+          "did you had",
+          "are you have"
+        ],
+        "correctIndex": 0,
+        "feedback": "Die Kamera gehört der Person noch. Deshalb heißt es have you had. Since my birthday nennt den Beginn."
+      },
+      {
+        "id": "dialogues-6",
+        "text": "“Who ___ you the camera on your birthday last year?” – “My aunt.”",
+        "options": [
+          "given",
+          "has given",
+          "gave"
+        ],
+        "correctIndex": 2,
+        "feedback": "Who ist hier selbst das Subjekt. Im Simple Past genügt die zweite Form gave."
+      },
+      {
+        "id": "dialogues-7",
+        "text": "“We haven’t seen the new play yet.” Welche Aussage stimmt?",
+        "options": [
+          "Gestern haben wir das Stück zum letzten Mal gesehen.",
+          "Wir haben das Stück schon mehrmals gesehen.",
+          "Bis jetzt haben wir das neue Stück noch nicht gesehen."
+        ],
+        "correctIndex": 2,
+        "feedback": "Haven’t seen … yet bedeutet „bis jetzt noch nicht gesehen“. Ob ein Besuch geplant ist, bleibt offen."
+      },
+      {
+        "id": "dialogues-8",
+        "text": "“Have you ever missed a train?” Welche Antwort nennt ein konkretes Erlebnis?",
+        "options": [
+          "Yes. I have missed it last Friday.",
+          "Yes. I missed the last train on Friday.",
+          "Yes. I did missed it on Friday."
+        ],
+        "correctIndex": 1,
+        "feedback": "Die Frage betrifft Erfahrungen. Die Antwort erzählt von einem bestimmten Freitag und wechselt deshalb zu I missed."
+      }
+    ]
   }
 ]
