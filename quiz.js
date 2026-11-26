@@ -60,6 +60,7 @@ const entries=all(),newCount=entries.filter(x=>!status(x.key).attempts).length;
 const review=entries.filter(x=>status(x.key).attempts&&status(x.key).due<=Date.now()).length;
 const mastered=entries.filter(x=>status(x.key).streak>=3).length;
 const box=el("section",undefined,"panel overview-card");box.append(el("span","DEIN KLEINER LERNPLAN · ♡","eyebrow"),el("h2","Deine Lernrunde ♡"),el("p","Du musst nicht alles auf einmal können. Jeder kleine Schritt zählt.","muted"));
+const intro=el("ol");for(const line of ["Wähle ein Thema oder starte mit „Jetzt gezielt üben“.","Lies die Erklärung, überlege in Ruhe und wähle deine Antwort. Eine Runde hat bis zu acht Fragen.","Wiederhole schwierige Fragen später. Pausen sind jederzeit möglich."])intro.append(el("li",line));box.append(intro,el("p","Optional: Schalte unten das Wochenziel ein. Alle drei Fächer zählen zusammen; jede Frage zählt pro Tag nur einmal.","muted"),el("p","Du musst nicht perfekt sein, um Fortschritte zu machen.","motto"));
 const stats=el("div",undefined,"stats");for(const t of ["Neu: "+newCount,"Jetzt üben: "+review,"Gut gefestigt: "+mastered])stats.append(el("span",t));box.append(stats);
 const ready=entries.filter(x=>status(x.key).due<=Date.now());const btn=el("button",ready.length?"Jetzt gezielt üben →":"Für heute alles geschafft ♡","btn");btn.disabled=!ready.length;btn.onclick=()=>session(ready);box.append(btn);root.append(box);
 root.append(rewardPanel(entries));
