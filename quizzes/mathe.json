@@ -1162,5 +1162,551 @@
         "feedback": "√7 ist irrational und damit reell, aber nicht rational."
       }
     ]
+  },
+  {
+    "id": "mathe-wurzelrechnung-b",
+    "title": "Wurzelrechnung und Potenzen",
+    "description": "Allgemeines Übungsquiz zur Mathematik der Mittelstufe.",
+    "explanation": "Quadrat- und Kubikwurzeln sind Umkehrungen von Potenzen. Nutze passende Rechengesetze und achte auf Vorzeichen.",
+    "memoryTip": "Quadratische Faktoren herausziehen; nur Produkte und Quotienten unter einer Wurzel zusammenfassen.",
+    "questions": [
+      {
+        "id": "mathe-wurzelrechnung-b-01",
+        "text": "√225 = ?",
+        "options": [
+          "15",
+          "-15",
+          "25"
+        ],
+        "correctIndex": 0,
+        "feedback": "15² = 225."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-02",
+        "text": "Was ist die Quadratwurzel aus (−8)²?",
+        "options": [
+          "64",
+          "8",
+          "−8"
+        ],
+        "correctIndex": 1,
+        "feedback": "Die Quadratwurzel eines Quadrats ergibt den Betrag."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-03",
+        "text": "−(−7)² = ?",
+        "options": [
+          "49",
+          "−14",
+          "−49"
+        ],
+        "correctIndex": 2,
+        "feedback": "Das äußere Minus bleibt nach dem Quadrieren stehen."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-04",
+        "text": "√0,0064 = ?",
+        "options": [
+          "0,08",
+          "0,8",
+          "0,008"
+        ],
+        "correctIndex": 0,
+        "feedback": "0,08 · 0,08 = 0,0064."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-05",
+        "text": "√(36/49) = ?",
+        "options": [
+          "6/49",
+          "6/7",
+          "36/7"
+        ],
+        "correctIndex": 1,
+        "feedback": "Zähler und Nenner getrennt radizieren."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-06",
+        "text": "√8 · √18 = ?",
+        "options": [
+          "√26",
+          "144",
+          "12"
+        ],
+        "correctIndex": 2,
+        "feedback": "Das Produkt unter der Wurzel ist 144."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-07",
+        "text": "√98 : √2 = ?",
+        "options": [
+          "7",
+          "49",
+          "√96"
+        ],
+        "correctIndex": 0,
+        "feedback": "98 : 2 = 49 und √49 = 7."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-08",
+        "text": "Vereinfache √48.",
+        "options": [
+          "16√3",
+          "4√3",
+          "8√3"
+        ],
+        "correctIndex": 1,
+        "feedback": "48 = 16 · 3."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-09",
+        "text": "Vereinfache √200.",
+        "options": [
+          "20√2",
+          "100√2",
+          "10√2"
+        ],
+        "correctIndex": 2,
+        "feedback": "200 = 100 · 2."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-10",
+        "text": "Vereinfache √45 − √20.",
+        "options": [
+          "√5",
+          "√25",
+          "5√5"
+        ],
+        "correctIndex": 0,
+        "feedback": "3√5 − 2√5 = √5."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-11",
+        "text": "Vereinfache √(12a²) für a > 0.",
+        "options": [
+          "2√(3a)",
+          "2a√3",
+          "4a√3"
+        ],
+        "correctIndex": 1,
+        "feedback": "12a² = 4 · 3 · a²."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-12",
+        "text": "Vereinfache √(9x) für x > 0.",
+        "options": [
+          "3x",
+          "9√x",
+          "3√x"
+        ],
+        "correctIndex": 2,
+        "feedback": "√9 = 3; √x bleibt stehen."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-13",
+        "text": "(4 + √3)² = ?",
+        "options": [
+          "19 + 8√3",
+          "19",
+          "13 + 8√3"
+        ],
+        "correctIndex": 0,
+        "feedback": "16 + 8√3 + 3."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-14",
+        "text": "(7 + √2)(7 − √2) = ?",
+        "options": [
+          "45",
+          "47",
+          "51"
+        ],
+        "correctIndex": 1,
+        "feedback": "49 − 2 = 47."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-15",
+        "text": "√(y² − 6y + 9) = ? für alle reellen y.",
+        "options": [
+          "y − 3",
+          "y² − 3",
+          "∣y − 3∣"
+        ],
+        "correctIndex": 2,
+        "feedback": "Der Radikand ist (y − 3)²."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-16",
+        "text": "Welcher Bruch entspricht 3/√2 mit rationalem Nenner?",
+        "options": [
+          "3√2/2",
+          "3√2",
+          "3/2"
+        ],
+        "correctIndex": 0,
+        "feedback": "Mit √2/√2 erweitern."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-17",
+        "text": "Welcher Faktor macht √7 + 1 durch Multiplikation rational?",
+        "options": [
+          "√7",
+          "√7 − 1",
+          "√7 + 1"
+        ],
+        "correctIndex": 1,
+        "feedback": "Das Produkt ist 7 − 1 = 6."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-18",
+        "text": "Welche Zahl ist irrational?",
+        "options": [
+          "√121",
+          "0,45",
+          "√19"
+        ],
+        "correctIndex": 2,
+        "feedback": "19 ist keine Quadratzahl."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-19",
+        "text": "Zwischen welchen ganzen Zahlen liegt √82?",
+        "options": [
+          "9 und 10",
+          "8 und 9",
+          "10 und 11"
+        ],
+        "correctIndex": 0,
+        "feedback": "81 < 82 < 100."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-20",
+        "text": "∛216 = ?",
+        "options": [
+          "72",
+          "6",
+          "36"
+        ],
+        "correctIndex": 1,
+        "feedback": "6³ = 216."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-21",
+        "text": "∛(−64) = ?",
+        "options": [
+          "4",
+          "−8",
+          "−4"
+        ],
+        "correctIndex": 2,
+        "feedback": "(−4)³ = −64."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-22",
+        "text": "∛0,125 = ?",
+        "options": [
+          "0,5",
+          "0,25",
+          "0,05"
+        ],
+        "correctIndex": 0,
+        "feedback": "0,5³ = 0,125."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-23",
+        "text": "Ein Würfel hat 512 cm³ Volumen. Wie lang ist seine Kante?",
+        "options": [
+          "64 cm",
+          "8 cm",
+          "16 cm"
+        ],
+        "correctIndex": 1,
+        "feedback": "8³ = 512."
+      },
+      {
+        "id": "mathe-wurzelrechnung-b-24",
+        "text": "Wie verändert sich das Würfelvolumen bei dreifacher Kantenlänge?",
+        "options": [
+          "Es wird 9-mal so groß.",
+          "Es wird 3-mal so groß.",
+          "Es wird 27-mal so groß."
+        ],
+        "correctIndex": 2,
+        "feedback": "(3a)³ = 27a³."
+      }
+    ]
+  },
+  {
+    "id": "mathe-brueche-prozent-zufall-a",
+    "title": "Bruchrechnung, Prozente und Wahrscheinlichkeit",
+    "description": "Allgemeines Übungsquiz zur Mathematik der Mittelstufe.",
+    "explanation": "Brüche und Dezimalzahlen beschreiben Anteile. Wahrscheinlichkeiten liegen zwischen 0 und 1.",
+    "memoryTip": "Erst Bezugsgröße bestimmen, dann rechnen und das Ergebnis prüfen.",
+    "questions": [
+      {
+        "id": "mathe-brueche-prozent-zufall-a-01",
+        "text": "2/3 + 1/4 = ?",
+        "options": [
+          "11/12",
+          "3/7",
+          "3/12"
+        ],
+        "correctIndex": 0,
+        "feedback": "8/12 + 3/12 = 11/12."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-02",
+        "text": "5/6 − 1/4 = ?",
+        "options": [
+          "4/12",
+          "7/12",
+          "4/2"
+        ],
+        "correctIndex": 1,
+        "feedback": "10/12 − 3/12 = 7/12."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-03",
+        "text": "3/7 · 14/15 = ?",
+        "options": [
+          "42/22",
+          "1/5",
+          "2/5"
+        ],
+        "correctIndex": 2,
+        "feedback": "42/105 = 2/5."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-04",
+        "text": "4/9 : 2/3 = ?",
+        "options": [
+          "2/3",
+          "8/27",
+          "3/2"
+        ],
+        "correctIndex": 0,
+        "feedback": "4/9 · 3/2 = 2/3."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-05",
+        "text": "2,05 + 0,8 = ?",
+        "options": [
+          "10,05",
+          "2,85",
+          "2,13"
+        ],
+        "correctIndex": 1,
+        "feedback": "2,05 + 0,80 = 2,85."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-06",
+        "text": "3,2 − 0,46 = ?",
+        "options": [
+          "3,66",
+          "2,84",
+          "2,74"
+        ],
+        "correctIndex": 2,
+        "feedback": "3,20 − 0,46 = 2,74."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-07",
+        "text": "0,4 · 0,09 = ?",
+        "options": [
+          "0,036",
+          "0,36",
+          "0,0036"
+        ],
+        "correctIndex": 0,
+        "feedback": "4 · 9 = 36; drei Nachkommastellen."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-08",
+        "text": "0,84 : 0,07 = ?",
+        "options": [
+          "120",
+          "12",
+          "1,2"
+        ],
+        "correctIndex": 1,
+        "feedback": "84 : 7 = 12."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-09",
+        "text": "7/20 als Dezimalzahl?",
+        "options": [
+          "0,7",
+          "0,28",
+          "0,35"
+        ],
+        "correctIndex": 2,
+        "feedback": "35/100 = 0,35."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-10",
+        "text": "0,045 als vollständig gekürzter Bruch?",
+        "options": [
+          "9/200",
+          "9/20",
+          "45/100"
+        ],
+        "correctIndex": 0,
+        "feedback": "45/1000 = 9/200."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-11",
+        "text": "0,777… als Bruch?",
+        "options": [
+          "7/99",
+          "7/9",
+          "7/10"
+        ],
+        "correctIndex": 1,
+        "feedback": "Die Periode 7 ergibt 7/9."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-12",
+        "text": "0,1666… (Periode 6) als gekürzter Bruch?",
+        "options": [
+          "16/99",
+          "1/16",
+          "1/6"
+        ],
+        "correctIndex": 2,
+        "feedback": "1/10 + 6/90 = 1/6."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-13",
+        "text": "Welcher gekürzte Bruch hat eine abbrechende Dezimaldarstellung?",
+        "options": [
+          "3/25",
+          "2/7",
+          "5/12"
+        ],
+        "correctIndex": 0,
+        "feedback": "25 hat nur den Primfaktor 5."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-14",
+        "text": "0,72 als Prozentzahl?",
+        "options": [
+          "0,72 %",
+          "72 %",
+          "7,2 %"
+        ],
+        "correctIndex": 1,
+        "feedback": "Mit 100 multiplizieren."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-15",
+        "text": "35 % als vollständig gekürzter Bruch?",
+        "options": [
+          "35/10",
+          "3/5",
+          "7/20"
+        ],
+        "correctIndex": 2,
+        "feedback": "35/100 durch 5 kürzen."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-16",
+        "text": "Wie viel sind 15 % von 240?",
+        "options": [
+          "36",
+          "24",
+          "15"
+        ],
+        "correctIndex": 0,
+        "feedback": "0,15 · 240 = 36."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-17",
+        "text": "18 von 60 Beobachtungen gehören zu A. Relative Häufigkeit?",
+        "options": [
+          "60 %",
+          "30 %",
+          "18 %"
+        ],
+        "correctIndex": 1,
+        "feedback": "18 : 60 = 0,3."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-18",
+        "text": "Was ist die Hälfte von 3/5?",
+        "options": [
+          "2/5",
+          "3/7",
+          "3/10"
+        ],
+        "correctIndex": 2,
+        "feedback": "1/2 · 3/5 = 3/10."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-19",
+        "text": "Eine Urne enthält 3 gelbe und 9 grüne Kugeln. P(gelb)?",
+        "options": [
+          "1/4",
+          "1/3",
+          "3/5"
+        ],
+        "correctIndex": 0,
+        "feedback": "3 von 12 Kugeln sind gelb."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-20",
+        "text": "Ein fairer Würfel mit Zahlen von 1 bis 8: P(Zahl größer als 6)?",
+        "options": [
+          "3/4",
+          "1/4",
+          "3/8"
+        ],
+        "correctIndex": 1,
+        "feedback": "7 und 8 sind zwei von acht Ergebnissen."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-21",
+        "text": "Ein Glücksradsektor misst 108°. Wie groß ist seine Wahrscheinlichkeit?",
+        "options": [
+          "40 %",
+          "10 %",
+          "30 %"
+        ],
+        "correctIndex": 2,
+        "feedback": "108 : 360 = 0,3."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-22",
+        "text": "Drei mögliche Ergebnisse haben Wahrscheinlichkeiten 0,2, 0,35 und p. Wie groß ist p?",
+        "options": [
+          "0,45",
+          "0,55",
+          "0,65"
+        ],
+        "correctIndex": 0,
+        "feedback": "1 − 0,2 − 0,35 = 0,45."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-23",
+        "text": "Wie viele Treffer erwartet man bei 80 Versuchen und P(Treffer) = 3/8?",
+        "options": [
+          "40",
+          "30",
+          "10"
+        ],
+        "correctIndex": 1,
+        "feedback": "80 · 3/8 = 30."
+      },
+      {
+        "id": "mathe-brueche-prozent-zufall-a-24",
+        "text": "Sind bei 100 Würfen mit einer idealen Münze genau 50-mal Kopf garantiert?",
+        "options": [
+          "Ja",
+          "Nur wenn die Münze neu ist",
+          "Nein"
+        ],
+        "correctIndex": 2,
+        "feedback": "50 ist die erwartete Häufigkeit; die tatsächliche Anzahl kann abweichen."
+      }
+    ]
   }
 ]
